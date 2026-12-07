@@ -15,7 +15,7 @@ const CONFIG = {
   //    - 方式 A（推荐）：把抖音工厂视频上传到 YouTube 后，填入 Embed 链接，如 "https://www.youtube.com/embed/YOUR_VIDEO_ID"
   //    - 方式 B：把导出的工厂 MP4 放到本目录下 assets/factory-tour.mp4，然后填 "assets/factory-tour.mp4"
   //    - 留空 "" 时自动显示“预约工厂实景视频验厂”卡片
-  factoryVideoUrl: "assets/factory-tour.mp4",
+  factoryVideoUrl: "factory-tour.mp4",
 
   // 4. 装柜参考数据说明：
   //    下方各型号 pcsPer40HQ 为行业同尺寸常规参考值，上线前请与工厂物流核对最新托盘/装柜片数后修改。
